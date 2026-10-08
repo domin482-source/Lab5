@@ -37,11 +37,24 @@ public class Main {
                 System.out.print("Equation: ");
                 tokenSequence = getNextSequence(myScanner);
                 if (tokenSequence != null) {
+
+
                     // Replace the code starting here with code to evaluate the expression
-                    System.out.print("Read equation: ");
+                    System.out.print("Result: ");
+                    Stack<Token> tokenStack = new Stack<>();
                     for (Token tok : tokenSequence) {
-                        System.out.print(tok.getTokenString() + " ");
+                        tokenStack.push(tok);
                     }
+                    while (!tokenStack.isEmpty()){
+                        String first = tokenStack.pop().getTokenString();
+                        String second = tokenStack.pop().getTokenString();
+
+                        //2 tokens
+                        //
+                    }
+
+
+
                     System.out.println();
                     // End where to replace
                 }
